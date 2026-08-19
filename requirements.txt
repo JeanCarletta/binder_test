@@ -1,2 +1,2 @@
 plotly
-ipywidgets
+ipywidgets==8.1.9
