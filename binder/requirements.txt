@@ -1,0 +1,2 @@
+plotly
+ipywidgets==8.1.9
