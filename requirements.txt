@@ -1,2 +1,2 @@
-plotly
+plotly==6.9.0
 ipywidgets==8.1.9
